@@ -69,7 +69,7 @@ Cette étape permet d'utiliser la commande `sqlite3` depuis n'importe quel dossi
 
 Dans un nouveau terminal, exécutez :
 
-``` powershell
+``` bash
 sqlite3 --version
 ```
 
