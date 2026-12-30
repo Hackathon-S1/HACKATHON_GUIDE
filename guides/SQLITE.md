@@ -100,26 +100,15 @@ Cette commande ouvre `etudiants.db` si le fichier existe dans le dossier. Sinon,
 Une fois dans l'invite `sqlite>`, vous pouvez utiliser les commandes
 suivantes :
 
-  -----------------------------------------------------------------------
-  Commande                            Description
-  ----------------------------------- -----------------------------------
-  `.help`                             Affiche l'aide des commandes
-                                      SQLite.
 
-  `.databases`                        Affiche les bases actuellement
-                                      ouvertes.
-
-  `.tables`                           Affiche les tables de la base
-                                      courante.
-
-  `.schema`                           Affiche la structure des tables et
-                                      des autres objets.
-
-  `.read fichier.sql`                 Exécute les instructions SQL
-                                      contenues dans un fichier.
-
-  `.quit`                             Ferme SQLite et quitte l'invite.
-  -----------------------------------------------------------------------
+| Commande | Description |
+|---|---|
+| `.help` | Affiche l'aide des commandes SQLite |
+| `.databases` | Affiche les bases de données actuellement ouvertes |
+| `.tables` | Affiche les tables de la base de données courante |
+| `.schema` | Affiche la structure des tables et des autres objets de la base |
+| `.read fichier.sql` | Exécute les instructions SQL contenues dans un fichier |
+| `.quit` | Ferme SQLite et quitte l'invite de commandes |
 
 ------------------------------------------------------------------------
 
